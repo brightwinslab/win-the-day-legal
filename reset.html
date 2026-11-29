@@ -21,7 +21,7 @@
   document.getElementById('openWeb').href = web;
   if (/Android/i.test(navigator.userAgent)) {
     var q = 'at=' + encodeURIComponent(p.get('access_token')) + '&rt=' + encodeURIComponent(p.get('refresh_token') || '') + '&type=recovery';
-    document.getElementById('openApp').href = 'intent://open/reset?' + q + '#Intent;scheme=wintheday;S.browser_fallback_url=' + encodeURIComponent(web) + ';end';
+    document.getElementById('openApp').href = 'intent://open/reset?' + q + '#Intent;scheme=wintheday;package=com.brightwinslab.winthedayfamily;S.browser_fallback_url=' + encodeURIComponent(web) + ';end';
     document.getElementById('android').hidden = false; document.getElementById('appline').hidden = false;
   }
   history.replaceState(null, '', location.pathname); // don't leave sign-in tokens in the address bar
